@@ -1,0 +1,10 @@
+import os
+import time
+def main():
+    while True:
+        try:
+            print('Retrying...')
+            os.system('python3 summary.py')
+            time.sleep(10)
+        except Exception as e:
+            print(f
