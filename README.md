@@ -72,8 +72,4 @@ Open the provided Local URL in your browser (usually `http://localhost:8501`).
 - `output/`: Directory where all securely-generated local files are populated.
 - `requirements.txt`: Needed libraries.
 
-## Deliverables Checklist
-- [x] Create a public GitHub repository with this README.
-- [ ] Record a 2-3 minute Video Demo displaying at least two intent formats, and publish it as an Unlisted YouTube link.
-- [ ] Write a Technical Article explaining the architecture, model choices, and challenges faced (Substack/Medium/Dev.to).
-- [ ] Submit all links through the official form.
+
